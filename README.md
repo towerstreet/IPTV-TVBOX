@@ -15,11 +15,6 @@
 
 ---
 
-### 我的加速链接：
-- [**Towerstreet/IPTV-TVBOX**](https://github.com/towerstreet/IPTV-TVBOX/)
-
-    - 🎞️[***[IPTV]***](https://proxy.v2gh.com/https://raw.githubusercontent.com/towerstreet/IPTV-TVBOX/main/IPTV.m3u)
-
 ### 大佬们的链接：
 
 - [**YueChan/Live**](https://github.com/YueChan/Live)
