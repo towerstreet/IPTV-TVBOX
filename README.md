@@ -18,10 +18,6 @@
 ### 大佬们的链接：
 
 - [**YueChan/Live**](https://github.com/YueChan/Live)
-
-    - 🌍[***[Globle]***](https://github.com/YueChan/Live/blob/main/Global.m3u)
-    - 📻[***[Radio]***](https://github.com/YueChan/Live/blob/main/Radio.m3u)
-
 - [**FunctionError/PiratesTv**](https://github.com/FunctionError/PiratesTv)
 
     - 🌍[***[Globle]***](https://github.com/FunctionError/PiratesTv/blob/main/combined_playlist.m3u)
