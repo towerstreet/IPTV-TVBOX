@@ -27,7 +27,7 @@ jobs:
     - name: Download M3U Files
       run: |
         curl -o ITV.m3u https://raw.githubusercontent.com/towerstreet/IPTV-TVBOX/refs/heads/main/ITV.m3u
-        curl -o GNTV.m3u https://github.com/YueChan/Live/raw/refs/heads/main/GNTV.m3u
+        curl -o GNTV.m3u https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/GNTV.m3u
 
     - name: Merge M3U Files
       run: cat ITV.m3u Global.m3u > IPTV.m3u
