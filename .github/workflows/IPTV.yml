@@ -30,7 +30,7 @@ jobs:
         curl -o GNTV.m3u https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/GNTV.m3u
 
     - name: Merge M3U Files
-      run: cat ITV.m3u Global.m3u > IPTV.m3u
+      run: cat ITV.m3u GNTV.m3u > IPTV.m3u
 
     - name: Delete Original M3U Files
       run: |
